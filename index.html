@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="A beautiful Father's Day tribute and greeting.">
+<meta property="og:title" content="Happy Father's Day Papa ❤️">
+<meta property="og:description" content="A beautiful Father's Day tribute and greeting.">
+<meta property="og:type" content="website">
+<title>Happy Father's Day Papa ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    overflow:hidden;
+    background:linear-gradient(135deg,#ffecd2,#fcb69f);
+}
+
+.slide{
+    width:100vw;
+    height:100vh;
+    display:none;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+    padding:20px;
+}
+
+.active{
+    display:flex;
+}
+
+.card{
+    background:rgba(255,255,255,0.95);
+    padding:30px;
+    border-radius:25px;
+    max-width:900px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.15);
+    animation:fadeIn 1.2s ease;
+}
+
+h1{
+    color:#d35400;
+    margin-bottom:20px;
+}
+
+p{
+    font-size:1.15rem;
+    line-height:1.9;
+    color:#444;
+}
+
+.btn{
+    margin-top:25px;
+    padding:14px 35px;
+    border:none;
+    border-radius:30px;
+    background:#e67e22;
+    color:white;
+    font-size:1rem;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+    background:#d35400;
+}
+
+.heart{
+    font-size:70px;
+    animation:beat 1s infinite;
+}
+
+.music-title{
+    font-size:2rem;
+    color:#d35400;
+    margin-bottom:15px;
+}
+
+audio{
+    margin-top:20px;
+    width:100%;
+    max-width:400px;
+}
+
+.footer{
+    margin-top:20px;
+    color:#888;
+    font-size:14px;
+}
+
+@keyframes beat{
+    50%{
+        transform:scale(1.15);
+    }
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.floating-heart{
+    position:fixed;
+    color:red;
+    opacity:0.25;
+    pointer-events:none;
+    animation:float 6s infinite ease-in-out;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-25px);
+    }
+    100%{
+        transform:translateY(0);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Slide 1 -->
+<div class="slide active" id="slide1">
+    <div class="card">
+        <div class="heart">❤️</div>
+
+        <h1>Happy Father's Day Papa</h1>
+
+        <p>
+        <b>ప్రియమైన నాన్న,</b><br><br>
+
+        నా నుండి మరియు అన్న నుండి మీకు హృదయపూర్వక తండ్రుల దినోత్సవ శుభాకాంక్షలు.<br><br>
+
+        మీరు క్షేమంగా ఉన్నారని ఆశిస్తున్నాము.
+        మా కోసం మీరు ఎన్నో త్యాగాలు చేశారు.
+        మా సంతోషం కోసం మీ ప్రశాంతతను కూడా వదిలి ఎంతో కష్టపడ్డారు.
+        మీరు చేసిన త్యాగాలు నిజంగా ఎంతో గొప్పవి.<br><br>
+
+        వాటిని మేము ఎప్పటికీ గుర్తుంచుకుంటాము మరియు
+        మీ కష్టానికి తగిన విలువ తీసుకురావడానికి మా వంతు ప్రయత్నం చేస్తాము.<br><br>
+
+        ❤️ ప్రేమతో,<br>
+        నేను మరియు అన్న
+        </p>
+
+        <button class="btn" onclick="nextSlide()">
+            Next Slide ➜
+        </button>
+    </div>
+</div>
+
+<!-- Slide 2 -->
+<div class="slide" id="slide2">
+    <div class="card">
+        <div class="heart">🎵</div>
+
+        <h1 class="music-title">
+            Music Dedicated For You Papa ❤️
+        </h1>
+
+        <p>
+            Nannaku Prematho ❤️
+        </p>
+
+        <audio id="bg-music" controls>
+            <source src="https://sentunes.online/mp3/Telugu%20Mp3/2015/Nannaku%20Prematho%20(2015)/6-Nannaku-SenSongsMp3.Co.mp3" type="audio/mpeg">
+        </audio>
+
+        <br>
+
+        <button class="btn" onclick="finalSlide()">
+            Final Message ❤️
+        </button>
+    </div>
+</div>
+
+<!-- Slide 3 -->
+<div class="slide" id="slide3">
+    <div class="card">
+        <div style="font-size:80px;">🎆</div>
+
+        <h1>Thank You Papa ❤️</h1>
+
+        <p>
+            No matter where life takes us,<br><br>
+
+            We will always remember your sacrifices,
+            your hard work and your endless love for us.<br><br>
+
+            Thank you for standing beside us,
+            guiding us and supporting us every day.<br><br>
+
+            We are proud to be your sons. ❤️
+        </p>
+
+        <div class="footer">
+            With Love ❤️
+        </div>
+    </div>
+</div>
+
+<script>
+function nextSlide(){
+    document.getElementById("slide1").classList.remove("active");
+    document.getElementById("slide2").classList.add("active");
+    const audio = document.getElementById("bg-music");
+    if(audio) {
+        audio.play().catch(e => console.log("Audio play blocked by browser:", e));
+    }
+}
+
+function finalSlide(){
+    document.getElementById("slide2").classList.remove("active");
+    document.getElementById("slide3").classList.add("active");
+}
+
+// Floating Hearts
+for(let i=0;i<30;i++){
+    let heart=document.createElement("div");
+    heart.innerHTML="❤️";
+    heart.classList.add("floating-heart");
+
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.top=Math.random()*100+"vh";
+    heart.style.fontSize=(15+Math.random()*30)+"px";
+    heart.style.animationDuration=(4+Math.random()*5)+"s";
+
+    document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
