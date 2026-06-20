@@ -40,5 +40,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 <div align="center">
-Made with ❤️ for Father's Day.
+Made with k r hari prajwal & k r anish ❤️ for Father's Day.
 </div>
